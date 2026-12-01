@@ -1,16 +1,16 @@
 #!/usr/bin/env node
-import { t as e } from "../dist/env.js";
-import { PHP as t, sandboxedSpawnHandlerFactory as n } from "@php-wasm/universal";
-import { createNodeFsMountHandler as r, loadNodeRuntime as i } from "@php-wasm/node";
+import { PHP as e, sandboxedSpawnHandlerFactory as t } from "@php-wasm/universal";
+import { createNodeFsMountHandler as n, loadNodeRuntime as r } from "@php-wasm/node";
+import { t as i } from "../dist/env.js";
 // src/cli.ts
-var a = new t(await i(e.php.version, { emscriptenOptions: {
+var a = new e(await r(i.php.version, { emscriptenOptions: {
 	ENV: {
 		...process.env,
-		TERM: e.php.cli
+		TERM: i.php.cli
 	},
 	processId: process.pid
 } }));
-a.mkdir(process.cwd()), a.mount(process.cwd(), r(process.cwd())), a.chdir(process.cwd()), await a.setSpawnHandler(n(async () => ({
+a.mkdir(process.cwd()), a.mount(process.cwd(), n(process.cwd())), a.chdir(process.cwd()), await a.setSpawnHandler(t(async () => ({
 	php: a,
 	reap: () => {}
 })));

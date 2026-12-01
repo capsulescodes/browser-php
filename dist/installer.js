@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-import { t as e } from "./env.js";
-import t from "fs";
-import n from "https";
-process.env.INIT_CWD === process.cwd() && !process.env.VITEST && process.exit(), n.get(`https://getcomposer.org/download/${e.composer.version}/composer.phar`, (n) => {
-	let r = process.env.INIT_CWD ? `${process.env.INIT_CWD}/${e.composer.path}` : e.composer.path;
-	t.existsSync(r) || t.mkdirSync(r, { recursive: !0 });
-	let i = t.createWriteStream(`${r}/${e.composer.name}`);
-	n.pipe(i);
+import e from "fs";
+import t from "https";
+import { t as n } from "./env.js";
+process.env.INIT_CWD === process.cwd() && !process.env.VITEST && process.exit(), t.get(`https://getcomposer.org/download/${n.composer.version}/composer.phar`, (t) => {
+	let r = process.env.INIT_CWD ? `${process.env.INIT_CWD}/${n.composer.path}` : n.composer.path;
+	e.existsSync(r) || e.mkdirSync(r, { recursive: !0 });
+	let i = e.createWriteStream(`${r}/${n.composer.name}`);
+	t.pipe(i);
 }).on("error", (e) => {
 	throw e;
 });

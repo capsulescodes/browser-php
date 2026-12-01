@@ -1,7 +1,7 @@
 {
 	"name" : "@capsulescodes/browser-php",
 	"description" : "PHP CLI and Web server on browser",
-	"version" : "0.6.19",
+	"version" : "0.6.20",
 	"keywords" : [
 		"node",
 		"browser",
@@ -33,18 +33,18 @@
 		"php-cli" : "bin/cli.js"
 	},
 	"dependencies" : {
-		"@php-wasm/node" : "^3.1.61",
+		"@php-wasm/node" : "^3.1.67",
 		"@dotenvx/dotenvx" : "^2.38.2",
-		"vite" : "^8.3.5"
+		"vite" : "^8.4.0"
 	},
 	"devDependencies" : {
-		"@stylistic/eslint-plugin" : "^5.10.0",
-		"@types/node" : "^26.6.6",
-		"eslint" : "^10.14.0",
+		"@stylistic/eslint-plugin" : "^6.0.1",
+		"@types/node" : "^26.6.11",
+		"eslint" : "^10.16.0",
 		"tsx" : "4.23.15",
 		"typescript" : "^6.0.3",
-		"typescript-eslint" : "^8.72.1",
-		"vitest" : "^5.0.5"
+		"typescript-eslint" : "^8.74.0",
+		"vitest" : "^5.1.2"
 	},
 	"type" : "module"
 }
